@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0560-subarray-sum-equals-k) |
 | [0646-maximum-length-of-pair-chain](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0646-maximum-length-of-pair-chain) |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
 ## Hash Table
 |  |
 | ------- |
@@ -184,10 +185,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
 ## Graph Theory
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0547-number-of-provinces) |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
 ## Matrix
 |  |
 | ------- |
@@ -247,4 +250,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0509-fibonacci-number) |
+## Minimum Spanning Tree
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
+## Prim's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
+## Kruskal's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
+## Borůvka's Algorithm
+|  |
+| ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/1584-min-cost-to-connect-all-points) |
 <!---LeetCode Topics End-->
