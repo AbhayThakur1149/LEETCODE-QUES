@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0027-remove-element) |
+| [0046-permutations](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0048-rotate-image) |
 | [0088-merge-sorted-array](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0088-merge-sorted-array) |
 | [0304-range-sum-query-2d-immutable](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0304-range-sum-query-2d-immutable) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0046-permutations) |
 | [0257-binary-tree-paths](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0257-binary-tree-paths) |
 ## Binary Lifting
 |  |
