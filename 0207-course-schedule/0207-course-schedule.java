@@ -1,0 +1,43 @@
+class Solution {
+    public boolean canFinish(int n, int[][] pre) {
+        List<List<Integer>> adj = new ArrayList<>();
+        for(int i = 0; i <= n; i++){
+            adj.add(new ArrayList<>());
+        }
+        int [] indegree = new int[n];
+        boolean [] visited = new boolean[n];
+        
+        for(int i = 0; i < pre.length; i++){ // adding count of edges to array list eg 0 -> 1
+            int a = pre[i][0];
+            int b = pre[i][1];
+            adj.get(b).add(a);
+            indegree[a]++; 
+        }
+        // Khan's algo
+        Queue<Integer> q = new LinkedList<>();
+        List<Integer> topologicalSort = new ArrayList<>();
+        for(int i = 0; i < n; i++){
+            if(indegree[i] == 0){
+                q.add(i);
+                visited[i] = true;
+            }
+        }
+        while(q.size() > 0){
+            int front = q.remove();
+            topologicalSort.add(front);
+            for(int ele : adj.get(front)){
+                indegree[ele]--;
+                if(indegree[ele] == 0){
+                    q.add(ele);
+                    visited[ele] = true;
+                }
+                
+            }
+        }
+        if(topologicalSort.size() == n){
+            return true;
+        }
+        else return false;
+        
+    }
+}
