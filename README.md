@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0046-permutations](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0046-permutations) |
+| [0052-n-queens-ii](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0052-n-queens-ii) |
 | [0257-binary-tree-paths](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0257-binary-tree-paths) |
 ## Binary Lifting
 |  |
@@ -295,4 +296,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0802-find-eventual-safe-states](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0802-find-eventual-safe-states) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/AbhayThakur1149/LEETCODE-QUES/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
